@@ -3,14 +3,14 @@
 Learning LLM inference by building it from scratch
 
 ## Plan
-1. **GPT from scratch:** build a small GPT following Karpathy's "Let's build GPT" and train it.
-2. **Fast generation:** Look into stuff like KV cache, prefill vs. decode, batching, quantization, speculative decoding.
-3. **Serving:** learn how production inference servers put these pieces together.
+1. Build a small transformer and train it
+2. Look into optimizations like KV cache, batching, quantization, speculative decoding
+3. Look into serving
 
 ## Structure
-- `notebooks/`: notebooks i use to learn and test stuff
-- `data/`: the dataset, not committed
-- will add proper python scripts later once things are working
+- `notebooks/`: Notebooks I use to learn and test stuff
+- `data/`: The dataset, not committed
+- Will add proper Python scripts later once things are working
 
 ## Setup
 ```
