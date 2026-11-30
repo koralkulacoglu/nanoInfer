@@ -10,6 +10,7 @@ Learning LLM inference by building it from scratch
 ## Structure
 - `notebooks/`: Notebooks I use to learn and test stuff
 - `data/`: The dataset, not committed
+- `out/`: Saved model weights, not committed
 - Will add proper Python scripts later once things are working
 
 ## Setup
