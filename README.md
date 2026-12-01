@@ -24,3 +24,5 @@ Stuff I used to learn along the way
 - [3Blue1Brown's neural network videos](https://www.3blue1brown.com/topics/neural-networks)
 - [Karpathy's Let's build GPT video](https://www.youtube.com/watch?v=kCc8FmEb1nY)
 - [Sebastian Raschka's KV cache article](https://sebastianraschka.com/blog/2025/coding-the-kv-cache-in-llms.html)
+- [Jay Mody's Speculative Sampling blog](https://jaykmody.com/blog/speculative-sampling)
+- [Fast Inference from Transformers via Speculative Decoding paper](https://arxiv.org/abs/2211.17192)
