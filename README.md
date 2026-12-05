@@ -3,9 +3,13 @@
 Learning LLM inference by building it from scratch
 
 ## Plan
-1. Build a small transformer and train it
-2. Look into optimizations like KV cache, batching, quantization, speculative decoding
-3. Look into serving
+- [x] Build a small transformer and train it
+- [ ] Look into optimizations
+  - [x] KV cache
+  - [x] Speculative decoding
+  - [ ] Batching
+  - [ ] Quantization
+- [ ] Look into serving
 
 ## Structure
 - `notebooks/`: Notebooks I use to learn and test stuff
