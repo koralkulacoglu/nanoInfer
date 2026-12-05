@@ -2,6 +2,8 @@
 
 Learning LLM inference by building it from scratch
 
+![race](assets/race.gif)
+
 ## Plan
 - [x] Build a small transformer and train it
 - [ ] Look into optimizations
@@ -15,6 +17,7 @@ Learning LLM inference by building it from scratch
 - `notebooks/`: Notebooks I use to learn and test stuff
 - `data/`: The dataset, not committed
 - `out/`: Saved model weights, not committed
+- `assets/`: Images for the readme
 
 ## Setup
 ```
